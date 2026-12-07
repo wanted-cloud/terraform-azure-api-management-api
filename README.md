@@ -19,13 +19,13 @@ The following requirements are needed by this module:
 
 - <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) (>= 1.11)
 
-- <a name="requirement_azurerm"></a> [azurerm](#requirement\_azurerm) (>=4.60.0)
+- <a name="requirement_azurerm"></a> [azurerm](#requirement\_azurerm) (5.7.0)
 
 ## Providers
 
 The following providers are used by this module:
 
-- <a name="provider_azurerm"></a> [azurerm](#provider\_azurerm) (>=4.60.0)
+- <a name="provider_azurerm"></a> [azurerm](#provider\_azurerm) (5.7.0)
 
 ## Required Inputs
 
@@ -485,18 +485,18 @@ Description: Resource ID of the associated API Version Set. Echoes the caller-pr
 
 The following resources are used by this module:
 
-- [azurerm_api_management_api.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_api) (resource)
-- [azurerm_api_management_api_diagnostic.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_api_diagnostic) (resource)
-- [azurerm_api_management_api_operation.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_api_operation) (resource)
-- [azurerm_api_management_api_operation_policy.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_api_operation_policy) (resource)
-- [azurerm_api_management_api_operation_tag.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_api_operation_tag) (resource)
-- [azurerm_api_management_api_policy.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_api_policy) (resource)
-- [azurerm_api_management_api_release.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_api_release) (resource)
-- [azurerm_api_management_api_schema.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_api_schema) (resource)
-- [azurerm_api_management_api_tag.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_api_tag) (resource)
-- [azurerm_api_management_api_version_set.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_api_version_set) (resource)
-- [azurerm_api_management_product_api.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_product_api) (resource)
-- [azurerm_api_management_workspace_api_version_set.this](https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/resources/api_management_workspace_api_version_set) (resource)
+- [azurerm_api_management_api.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management_api) (resource)
+- [azurerm_api_management_api_diagnostic.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management_api_diagnostic) (resource)
+- [azurerm_api_management_api_operation.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management_api_operation) (resource)
+- [azurerm_api_management_api_operation_policy.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management_api_operation_policy) (resource)
+- [azurerm_api_management_api_operation_tag.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management_api_operation_tag) (resource)
+- [azurerm_api_management_api_policy.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management_api_policy) (resource)
+- [azurerm_api_management_api_release.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management_api_release) (resource)
+- [azurerm_api_management_api_schema.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management_api_schema) (resource)
+- [azurerm_api_management_api_tag.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management_api_tag) (resource)
+- [azurerm_api_management_api_version_set.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management_api_version_set) (resource)
+- [azurerm_api_management_product_api.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management_product_api) (resource)
+- [azurerm_api_management_workspace_api_version_set.this](https://registry.terraform.io/providers/hashicorp/azurerm/5.7.0/docs/resources/api_management_workspace_api_version_set) (resource)
 
 ## Usage
 
